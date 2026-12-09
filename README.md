@@ -92,7 +92,7 @@ AI文章で読者がキレる原因は、絵文字ではありません。中身
 1. **クローンする（まずはお迎え）**
 
    ```bash
-   git clone [https://github.com/akvtr/ai-slop-japanese.git](https://github.com/akvtr/ai-slop-japanese.git)
+   git clone https://github.com/akvtr/ai-slop-japanese.git
    cd ai-slop-japanese
    ```
 
