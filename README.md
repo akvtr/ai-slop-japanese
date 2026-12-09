@@ -1,6 +1,6 @@
 # ai-slop-japanese
 
-日本語を、ChatGPT初期やGPT-4oっぽい見た目で書く Claude Code 用スキルです。
+Sloppableな日本語を、ChatGPT初期やGPT-4oっぽい見た目で書く Claude Code 用スキルです。
 見た目はAIっぽく、中身は誠実に。読み手が考えずに上れる文章にします。
 
 > 📌 **このREADMEも、ai-slop-japanese スキルを使って書いています。**
